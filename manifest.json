@@ -1,0 +1,21 @@
+{
+  "name": "خلاصه روزانه اخبار",
+  "short_name": "اخبار",
+  "description": "خلاصه هوشمند اخبار روزانه با هوش مصنوعی",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#07070f",
+  "theme_color": "#e8b84b",
+  "orientation": "portrait-primary",
+  "lang": "fa",
+  "dir": "rtl",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "categories": ["news", "productivity"],
+  "shortcuts": [
+    { "name": "اخبار جهان", "url": "/index.html?cat=world", "description": "آخرین اخبار جهان" },
+    { "name": "اخبار ایران", "url": "/index.html?cat=iran", "description": "آخرین اخبار ایران" }
+  ]
+}
